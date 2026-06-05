@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Silvia Aguilario Choque | Joyería Artesanal</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#333;
+}
+
+/* MENU */
+
+header{
+    background:#1a1a1a;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    color:#D4AF37;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#D4AF37;
+}
+
+/* HERO */
+
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1617038260897-41a1f14a8ca6?w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    background:#D4AF37;
+    color:black;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+/* SECCIONES */
+
+section{
+    padding:70px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:35px;
+    margin-bottom:40px;
+    color:#D4AF37;
+}
+
+/* SOBRE NOSOTROS */
+
+.sobre{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.sobre img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* PRODUCTOS */
+
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+    color:#D4AF37;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+/* HORARIOS */
+
+.horario{
+    background:#f7f7f7;
+    text-align:center;
+    border-radius:15px;
+    padding:40px;
+}
+
+/* CONTACTO */
+
+.contacto{
+    text-align:center;
+}
+
+.contacto p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#1a1a1a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+    position:fixed;
+    width:65px;
+    height:65px;
+    bottom:25px;
+    right:25px;
+    background:#25D366;
+    color:white;
+    border-radius:50%;
+    text-align:center;
+    line-height:65px;
+    font-size:35px;
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+    z-index:1000;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+.hero-content h1{
+font-size:35px;
+}
+
+.sobre{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+Joyería Silvia
+</div>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#productos">Productos</a>
+<a href="#horarios">Horarios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<h1>Joyería Artesanal Silvia Aguilario</h1>
+
+<p>
+Elegancia, tradición y autenticidad en cada pieza.
+</p>
+
+<a href="#productos" class="btn">
+Ver Colección
+</a>
+
+</div>
+
+</section>
+
+<section id="nosotros">
+
+<h2 class="titulo">Sobre Nosotros</h2>
+
+<div class="sobre">
+
+<img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=900">
+
+<div>
+
+<p>
+Contamos con más de 5 años creando joyas únicas elaboradas
+con técnicas ancestrales de filigrana combinadas con diseños
+modernos y minimalistas.
+</p>
+
+<br>
+
+<p>
+Cada pieza es elaborada cuidadosamente y cuenta con certificado
+de autenticidad de los materiales utilizados.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="productos">
+
+<h2 class="titulo">Nuestros Productos</h2>
+
+<div class="productos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=700">
+<h3>Anillos de Compromiso</h3>
+<p>alta joyeria personalizada en oro de ley y plata fina.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700">
+<h3>Collares</h3>
+<p>esencias minerales:cuarzos y anatistas en deseño de autor.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1635767798638-3665c5f2b4d4?w=700">
+<h3>Pendientes</h3>
+<p>maestria en filigrana:El arte de tejer el meta a mano.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=700">
+<h3>Pulseras</h3>
+<p>Orfebreria textil:Delicados hilos de plata entrelazados.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588444650733-d53dfc4d99ef?w=700">
+<h3>Mantenimiento</h3>
+<p>Servicio especializado de limpiza profunda, pulido técnico y restauración de piesas de alta joyeria.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=700">
+<h3>Grabados</h3>
+<p>Grabado de prisión para perpetuar nombre:fecha y mensajes conmemorativos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="horarios">
+
+<h2 class="titulo">Horario de Atención</h2>
+
+<div class="horario">
+
+<p><strong>Lunes a Viernes:</strong> 08:00 - 19:00</p>
+<br>
+
+<p><strong>Sábados:</strong> 08:00 - 17:00</p>
+<br>
+
+<p><strong>Domingos:</strong> 08:00 - 12:00</p>
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2 class="titulo">Contacto</h2>
+
+<div class="contacto">
+
+<p><strong>Propietaria:</strong> Silvia Aguilario Choque</p>
+
+<p><strong>Teléfono:</strong> 63662701</p>
+
+<p><strong>Dirección:</strong> Baldiviezo y Ecuador entre Villarroel</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Joyería Silvia Aguilario Choque.
+Todos los derechos reservados.
+</p>
+
+</footer>
+
+<!-- BOTON WHATSAPP -->
+
+<a
+class="whatsapp"
+href="https://wa.me/59163662701"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+</body>
+</html>
